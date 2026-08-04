@@ -1,0 +1,16 @@
+{
+  "name": "line-salon-bot",
+  "version": "1.0.0",
+  "description": "LINE Messaging API bot for a service business (salon/clinic) with an appointment booking flow.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "setup-menu": "node src/setupRichMenu.js"
+  },
+  "dependencies": {
+    "@line/bot-sdk": "^11.2.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2"
+  }
+}
